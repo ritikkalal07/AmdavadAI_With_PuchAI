@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Manek Chowk Night Market",
+    "type": "food",
+    "description": "Legendary late-night food market. Famous for Gwaliori Dosa, Paan, and more.",
+    "lat": 23.0245,
+    "lon": 72.5839
+  },
+  {
+    "name": "Law Garden Khau Galli",
+    "type": "food",
+    "description": "A bustling street food paradise offering everything from Chinese bhel to Ragda Patties.",
+    "lat": 23.0280,
+    "lon": 72.5625
+  },
+  {
+    "name": "Induben Khakhrawala",
+    "type": "snack",
+    "description": "The go-to place for authentic Gujarati snacks like Khakhra, Fafda, and Dhokla.",
+    "lat": 23.0298,
+    "lon": 72.5668
+  },
+  {
+    "name": "Kalupur Railway Station BRTS",
+    "type": "transport",
+    "description": "Major BRTS hub connecting to the main railway station.",
+    "lat": 23.0293,
+    "lon": 72.6015
+  },
+  {
+    "name": "Nehrunagar BRTS",
+    "type": "transport",
+    "description": "Key transport link in the Ambawadi area.",
+    "lat": 23.0163,
+    "lon": 72.5471
+  },
+  {
+    "name": "Sabarmati Ashram",
+    "type": "sightseeing",
+    "description": "Mahatma Gandhi's former residence, a place of profound peace and history.",
+    "lat": 23.0610,
+    "lon": 72.5807
+  },
+  {
+    "name": "Adalaj Stepwell",
+    "type": "sightseeing",
+    "description": "An intricate five-story stepwell dating back to 1498.",
+    "lat": 23.1654,
+    "lon": 72.5804
+  },
+  {
+    "name": "Kankaria Lake",
+    "type": "sightseeing",
+    "description": "A large polygonal lake with an amusement park, zoo, and evening light shows.",
+    "lat": 23.0068,
+    "lon": 72.6027
+  }
+]
